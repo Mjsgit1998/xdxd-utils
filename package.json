@@ -1,0 +1,52 @@
+{
+  "author": "mjs <1173973049@qq.com>",
+  "name": "xdxd-utils",
+  "version": "1.0.0",
+  "description": "山东信达工具库，Vue3插件，提供常用的前端工具方法和hooks",
+  "main": "dist/xdxd-utils.umd.js",
+  "module": "dist/xdxd-utils.es.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/xdxd-utils.es.js",
+      "require": "./dist/xdxd-utils.umd.js"
+    },
+    "./components": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/xdxd-utils.es.js",
+      "require": "./dist/xdxd-utils.umd.js"
+    },
+    "./hooks": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/xdxd-utils.es.js",
+      "require": "./dist/xdxd-utils.umd.js"
+    },
+    "./utils": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/xdxd-utils.es.js",
+      "require": "./dist/xdxd-utils.umd.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vue3",
+    "utils",
+    "hooks",
+    "components"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "typescript": "^5.9.2",
+    "vite": "^6.3.5",
+    "vue": "^3.5.18"
+  }
+}
